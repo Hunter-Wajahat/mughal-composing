@@ -1,0 +1,48 @@
+.topnav{
+    border-right: 1px solid gray;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    position: fixed;
+    left: 0px;
+    height: 100vh;
+    padding: 0px;
+    background-color: #111;
+    z-index: 999;
+}
+.topnav .name, .topnav .contactNum{
+       transform: rotate(-90deg);
+       margin: 0px;
+}
+.name{
+    font-weight: bolder;
+    margin: 0px;
+}
+
+/* Mobile / narrow screens: make navbar horizontal at top */
+@media (max-width: 768px) {
+    .topnav{
+        width: 100%;
+        height: auto;
+        top: 0px;
+        flex-direction: row;
+        justify-content: space-around;
+        position: fixed;
+        left: 0;
+    }
+    .topnav .name, .topnav .contactNum{
+       transform: rotate(0deg);
+       margin: 0px;
+    }
+}
+/* @media(max-width: 320px){
+    .menuIcon{
+        display: none;
+    }
+} */
+@media(max-width: 360px){
+    .menuIcon{
+        display: none;
+    }
+}

@@ -1,0 +1,20 @@
+/* body{
+  background-color: #251A66;
+} */
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+:root {
+  --background-color: #251A66;
+  --color: #ff901e;
+  --main-font: "Roboto", sans-serif;
+
+  --footer-bg: #222529;
+  --footer-text-color: #adb5bd;
+  --footer-heading-color: #ffffff;
+  --footer-link-color: #adb5bd;
+  --footer-link-hover-color: #ffffff;
+  --footer-border-color: #3b3f44;
+}
